@@ -8,9 +8,9 @@ import java.sql.SQLException;
 public class JdbcHelper {
     public static final String HOSTNAME = "localhost";
     public static final String PORT = "1433";
-    public static final String DBNAME = "Test";
+    public static final String DBNAME = "EduSys";
     public static final String USERNAME = "sa";
-    public static final String PASSWORD = "songlong";
+    public static final String PASSWORD = "123";
 
     public static Connection getConnection() {
         String Url = "jdbc:sqlserver://"+ HOSTNAME+ ":"+ PORT+ ";databaseName="+ DBNAME+";encrypt=true;trustServerCertificate=true;";
